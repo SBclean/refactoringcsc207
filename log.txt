@@ -1,7 +1,6 @@
-1f9d8fc (HEAD -> main) Task 1.1
-d3a5a52 (origin/main, origin/HEAD) Initial commit
-
-3e9b96e (HEAD -> main) Task 2.1
+5d14f3c (HEAD -> main) Task 2.2
+8ee1c39 Task 2.1
+3e9b96e Task 2.1
 63604b3 Task 1.2
 1f9d8fc Task 1.1
 d3a5a52 (origin/main, origin/HEAD) Initial commit
